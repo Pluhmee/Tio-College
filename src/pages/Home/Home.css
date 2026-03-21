@@ -1,0 +1,271 @@
+/* === Offerings === */
+.offerings-section {
+  background: var(--cream);
+}
+
+.offerings-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.offerings-header .section-subtitle {
+  margin: 0 auto;
+}
+
+.offerings-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.offering-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 32px 28px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+  transition: var(--transition);
+  text-align: center;
+}
+
+.offering-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--blue-pale);
+}
+
+.offering-icon {
+  font-size: 36px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.offering-card h3 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+}
+
+.offering-card p {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* === About === */
+.about-section {
+  background: var(--white);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.about-content p {
+  font-size: 16px;
+  color: var(--text-mid);
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.about-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.about-image-wrap {
+  position: relative;
+}
+
+.about-image-wrap img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+}
+
+.about-image-badge {
+  position: absolute;
+  bottom: -20px;
+  left: -20px;
+  background: var(--blue-deep);
+  color: var(--white);
+  border-radius: 14px;
+  padding: 18px 22px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.badge-number {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.badge-text {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+/* === Mission === */
+.mission-section {
+  background: var(--blue-deep);
+  padding: 72px 0;
+}
+
+.mission-grid {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.mission-divider {
+  width: 1px;
+  height: 180px;
+  background: rgba(255,255,255,0.15);
+  flex-shrink: 0;
+}
+
+.mission-card {
+  flex: 1;
+  text-align: center;
+  padding: 0 16px;
+}
+
+.mission-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.mission-card h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 14px;
+}
+
+.mission-card p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.75;
+}
+
+/* === CTA Cards === */
+.cta-section {
+  background: var(--cream);
+}
+
+.cta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.cta-card {
+  background: var(--white);
+  border-radius: 14px;
+  padding: 28px 20px;
+  text-align: center;
+  text-decoration: none;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.cta-card:hover {
+  background: var(--blue-deep);
+  border-color: var(--blue-deep);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.cta-card:hover h3,
+.cta-card:hover p,
+.cta-card:hover .cta-arrow {
+  color: var(--white);
+}
+
+.cta-icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.cta-card h3 {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+  transition: color var(--transition);
+}
+
+.cta-card p {
+  font-size: 13px;
+  color: var(--text-muted);
+  transition: color var(--transition);
+}
+
+.cta-arrow {
+  margin-top: 16px;
+  font-size: 18px;
+  color: var(--blue-mid);
+  transition: color var(--transition);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .offerings-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .about-image-wrap img {
+    height: 300px;
+  }
+  .about-image-badge {
+    bottom: -16px;
+    left: 16px;
+  }
+  .mission-grid {
+    flex-direction: column;
+  }
+  .mission-divider {
+    width: 100%;
+    height: 1px;
+  }
+  .cta-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .cta-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-actions {
+    flex-direction: column;
+  }
+}

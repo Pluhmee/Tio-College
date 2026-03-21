@@ -1,0 +1,33 @@
+.gallery-caption-banner {
+  background: var(--blue-pale);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 0;
+}
+
+.gallery-caption-banner .container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: var(--text-mid);
+}
+
+.gallery-caption-banner span:first-child {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.gallery-caption-banner strong {
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.gallery-caption-banner .highlight {
+  color: var(--blue-mid);
+  font-weight: 600;
+}
+
+.gallery-page-section {
+  padding: 56px 0 80px;
+  background: var(--white);
+}

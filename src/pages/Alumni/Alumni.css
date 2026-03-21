@@ -1,0 +1,48 @@
+.alumni-intro {
+  background: var(--cream);
+  padding: 48px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.alumni-intro p {
+  font-size: 16px;
+  line-height: 1.85;
+  color: var(--text-mid);
+  max-width: 860px;
+  margin: 0 auto;
+  font-family: var(--font-body);
+}
+
+.alumni-section {
+  padding: 64px 0 80px;
+  background: var(--white);
+}
+
+.alumni-section-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.alumni-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .alumni-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .alumni-grid {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+    margin: 0 auto;
+  }
+}
