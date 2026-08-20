@@ -1,5 +1,6 @@
 import React, { Suspense, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route, ScrollRestoration } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import Navbar from './components/Navbar/Navbar';
 import Footer from './components/Footer/Footer';
 import './styles/global.css';
@@ -64,6 +65,7 @@ export default function App() {
         </Routes>
       </Suspense>
       <Footer />
+      <Analytics />
     </Router>
   );
 }
